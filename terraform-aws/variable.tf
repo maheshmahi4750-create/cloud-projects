@@ -10,9 +10,9 @@ variable "instance_type" {
 	}
 	
 	
-variable "bucket_name" {
+variable "bucket_name1" {
 	description = "S3 bucket name"
-	default		= "mahesh-terraform-bucket-7702"
+	default		= "mahesh-terraform-bucket-77023"
 	}
 
 

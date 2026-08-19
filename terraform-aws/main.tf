@@ -12,7 +12,7 @@ provider "aws" {
   region = var.region
 }
 
-resource "aws_security_group" "web_sg" {
+resource "aws_security_group" "web_sg1" {
   name        = "terraform-web-sg-${var.environment}"
   description = "Security group for ${var.environment}"
 
@@ -42,11 +42,11 @@ resource "aws_security_group" "web_sg" {
   }
 }
 
-resource "aws_instance" "web_server" {
+resource "aws_instance" "web_server1" {
   ami                    = "ami-0ac7b260cf76d8865"
   instance_type          = var.instance_type
   key_name               = "my-first-key"
-  vpc_security_group_ids = [aws_security_group.web_sg.id]
+  vpc_security_group_ids = [aws_security_group.web_sg1.id]
 
   tags = {
     Name        = "terraform-web-server"
@@ -55,7 +55,7 @@ resource "aws_instance" "web_server" {
 }
 
 resource "aws_s3_bucket" "my_bucket" {
-  bucket = var.bucket_name
+  bucket = var.bucket_name1
 
   tags = {
     Name        = "terraform-bucket"

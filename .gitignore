@@ -1,0 +1,6 @@
+'**/.terraform/' | Out-File -FilePath .gitignore -Encoding ascii
+'*.tfstate' | Add-Content -FilePath .gitignore -Encoding ascii
+'*.tfstate.backup' | Add-Content -FilePath .gitignore -Encoding ascii
+'*.tfplan' | Add-Content -FilePath .gitignore -Encoding ascii
+'*.exe' | Add-Content -FilePath .gitignore -Encoding ascii
+'*.pem' | Add-Content -FilePath .gitignore -Encoding ascii

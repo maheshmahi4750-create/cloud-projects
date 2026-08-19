@@ -1,6 +1,6 @@
 output "ec2_public_ip"	{
 	description = "Public IP of EC2 instance"
-	value	= aws_instance.web_server.public_ip
+	value	= aws_instance.web_server1.public_ip
 	}
 
 
@@ -12,5 +12,5 @@ output	"s3_bucket_name" {
 
 output	"security_group_id"	{
 	description = "security Group ID"
-	value = aws_security_group.web_sg.id
+	value = aws_security_group.web_sg1.id
 	}
