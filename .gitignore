@@ -1,0 +1,14 @@
+#Terraform
+
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+
+
+# Docker
+**/.docker/
+
+
+#AWS
+*.pem
